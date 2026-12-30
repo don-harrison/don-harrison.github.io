@@ -1,6 +1,10 @@
-theme: minima
-title: Project Blog
+title: Don Harrison
 author: Don Harrison
-description: Welcome to my Project Blog! Here I document my side projects and how I built them.
+description: Software development, scientific instrumentation and computational sensor research.
 url: "https://don-harrison.github.io"
 baseurl: "/Project-Blog"
+permalink: /blog/:title/
+plugins:
+  - jekyll-redirect-from
+redirect_from:
+  json: false

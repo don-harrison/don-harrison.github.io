@@ -2,6 +2,7 @@
 layout: post
 title: "Project Blog"
 date: 2025-03-04
+description: "How I set up a Jekyll site on GitHub Pages to keep a record of my side projects."
 ---
 
 ## Description

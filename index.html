@@ -1,0 +1,62 @@
+---
+layout: default
+title: Software & Instrumentation
+---
+<div class="intro"><div class="wrap hero">
+<div class="bio">
+<h1>Don Harrison<span>.</span></h1>
+<p class="role">Software developer &amp; ECE researcher</p>
+<p class="lead">I write software that controls instruments and collects data from them. In my research, I model how gas molecules change the resistance of nanoscale sensors.</p>
+<div class="actions">
+<a class="button primary" href="{{ '/assets/Don-Harrison-Resume.pdf' | relative_url }}" download="Don-Harrison-Resume.pdf"><svg class="ico" aria-hidden="true"><use href="#download"/></svg>Download résumé</a>
+<a class="button" href="#blog">Project Blog <svg class="ico" aria-hidden="true"><use href="#arr"/></svg></a>
+</div>
+<div class="print-only">github.com/don-harrison &nbsp; · &nbsp; don-harrison.github.io/Project-Blog/</div>
+</div>
+<figure>
+{% include module.svg %}
+<figcaption>Fig. 01 &nbsp; / &nbsp; Sensor module</figcaption>
+<button type="button" class="assemble"><svg class="ico" aria-hidden="true"><use href="#stack-icon"/></svg><span>Assemble</span></button>
+</figure>
+</div></div>
+<div class="wrap">
+<section id="experience">
+<h2>Experience</h2>
+<article class="job">
+<h3>Aerospace software</h3>
+<div><h4>Software Developer</h4><p>I build tools that help engineers track the structural integrity of aircraft.</p></div>
+</article>
+<article class="job">
+<h3>Scientific instrumentation</h3>
+<div><h4>Software Consultant</h4><p>I built a data collection application for a scanning instrument that pairs detector readings with motion control.</p></div>
+</article>
+<article class="job">
+<h3>Configuration management</h3>
+<div><h4>Configuration Analyst</h4><p>I helped aerospace engineering teams track changes to system configurations.</p></div>
+</article>
+</section>
+<section id="research">
+<h2>Research &amp; education</h2>
+<article class="job"><h3>Computational modeling</h3>
+<div><h4>Gas sensors</h4><p>How much does electrode spacing affect a sensor’s response? I model how current flows through nanoscale devices and compare my predictions with experimental measurements.</p></div></article>
+<article class="job"><h3>Education</h3><div><p>Graduate study in Electrical &amp; Computer Engineering</p><p>B.S. in Mathematics</p></div></article>
+<article class="job tools"><h3>Technical skills</h3><div><p>C# / .NET, Python, C++, Java, embedded systems, data acquisition, motion control, numerical modeling and microfabrication</p></div></article>
+</section>
+<section id="projects">
+<h2>Selected projects</h2>
+<div class="projects">
+<a href="https://github.com/don-harrison/open_smart_speaker"><small>C++ &nbsp; / &nbsp; Arm Cortex-M7</small><h3>Open smart speaker <svg class="ico" aria-hidden="true"><use href="#north"/></svg></h3><p>Bare-metal startup code and a TensorFlow Lite Micro inference example on the Teensy 4.0.</p></a>
+<a href="https://github.com/don-harrison/gpsTermProject"><small>Java &nbsp; / &nbsp; Numerical methods</small><h3>GPS simulation <svg class="ico" aria-hidden="true"><use href="#north"/></svg></h3><p>A satellite and receiver simulation that estimates a moving vehicle’s position from signal timing.</p></a>
+<a href="https://github.com/don-harrison/travel_planner"><small>Python &nbsp; / &nbsp; Travel data</small><h3>Travel planner <svg class="ico" aria-hidden="true"><use href="#north"/></svg></h3><p>An itinerary tool that combines flight and hotel searches with directions and national park information.</p></a>
+</div>
+</section>
+<section id="blog">
+<h2>Project Blog</h2>
+{% for post in site.posts %}
+<a class="entry" href="{{ post.url | relative_url }}">
+<div><h3>{{ post.title | escape }}</h3><p>{{ post.description | default: post.excerpt | strip_html | remove_first: 'Description' | strip | truncatewords: 24 | escape }}</p></div>
+<svg class="ico" aria-hidden="true"><use href="#arr"/></svg>
+</a>
+{% endfor %}
+</section>
+</div>

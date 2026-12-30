@@ -1,7 +1,3 @@
----
-layout: default
-title: Home
----
 <div class="container mt-4">
     <div class="row">
         {% for post in site.posts %}

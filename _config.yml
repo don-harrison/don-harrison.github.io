@@ -1,4 +1,6 @@
 theme: minima
-Title: Project Blog
+title: Project Blog
 author: Don Harrison
-description:  to my Project Blog! Here I detail some of the side projects I work on in my free time to keep track of how I've done stuff.
+description: Welcome to my Project Blog! Here I document my side projects and how I built them.
+url: "https://don-harrison.github.io"
+baseurl: "/Project-Blog"

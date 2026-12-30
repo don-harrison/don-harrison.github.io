@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "Project Blog"
-date: 2025-03-04
+redirect_from: /2025/03/04/project-blog.html
 description: "How I set up a Jekyll site on GitHub Pages to keep a record of my side projects."
 ---
 

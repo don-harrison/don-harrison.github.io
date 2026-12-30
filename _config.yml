@@ -2,7 +2,7 @@ title: Don Harrison
 author: Don Harrison
 description: Software development, scientific instrumentation and computational sensor research.
 url: "https://don-harrison.github.io"
-baseurl: "/Project-Blog"
+baseurl: ""
 permalink: /blog/:title/
 plugins:
   - jekyll-redirect-from

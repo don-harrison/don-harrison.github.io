@@ -1,7 +1,10 @@
 ---
 layout: post
 title: "Logseq AI Todo List Generator"
-redirect_from: /2025/03/04/logseq-ai-todo-list-generator.html
+redirect_from:
+  - /2025/03/04/logseq-ai-todo-list-generator.html
+  - /Project-Blog/2025/03/04/logseq-ai-todo-list-generator.html
+  - /Project-Blog/blog/logseq-ai-todo-list-generator/
 description: "Using a local language model, Python and Windows Task Scheduler to turn yesterday’s journal entries into a morning to-do list."
 ---
 ## Description
